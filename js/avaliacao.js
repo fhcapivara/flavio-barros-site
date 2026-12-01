@@ -12,6 +12,7 @@
   var VAGAS_MAX = 4;
   var AJUSTES = { lazer: 0.03, portaria: 0.02, sol: 0.02, vista: 0.02, reformado: 0.03, doc: -0.10 };
   var FAIXA = 0.20;
+  var MANUTENCAO = true;
   var TIPOS = { apartamento: "Apartamento", casa: "Casa", condominio: "Casa em condomínio fechado" };
   var ANALISE = {
     terreno: "terreno ou lote",
@@ -179,8 +180,8 @@
     }
     box.hidden = true;
     if (ANALISE[d.tipo]) { mostrarAnalise(d); done = true; }
-    else if (!base) {
-      out.innerHTML = '<p class="aval-need">Não foi possível carregar a base de preços agora. Fale comigo pelo WhatsApp e eu faço a avaliação para você.</p><a class="btn btn--green aval-wa" href="' + esc(waLink("")) + '">Receber a avaliação completa com o Flávio</a>';
+    else if (MANUTENCAO || !base) {
+      out.innerHTML = '<p class="aval-need">Estamos atualizando a base de anúncios. Fale comigo para receber a estimativa.</p><a class="btn btn--green aval-wa" href="' + esc(waLink("")) + '">Receber a avaliação completa com o Flávio</a>';
       done = true;
     } else { mostrar(d, calcular(d)); done = true; }
     out.parentNode.classList.add("has-result");
