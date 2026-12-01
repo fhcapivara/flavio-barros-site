@@ -1,0 +1,27 @@
+{
+  "versao": 1,
+  "comentario": "Base de preço por m² usada em /avaliacao-de-imoveis.html. Para usar valores por bairro, preencha o objeto 'bairros' (chave = nome do bairro em minúsculas e sem acento; 'apelidos' opcional). Quando o bairro digitado pelo visitante coincidir, o valor do bairro substitui o valor da cidade. Se um tipo estiver ausente no bairro, vale o valor da cidade.",
+  "fonte": {
+    "indice": "Índice FipeZAP",
+    "descricao": "preço médio de venda em Ribeirão Preto",
+    "mes": "novembro",
+    "ano": 2026,
+    "url": "https://downloads.fipe.org.br/indices/fipezap/fipezap-202611-residencial-venda.pdf"
+  },
+  "cidade": {
+    "nome": "Ribeirão Preto",
+    "apartamento": 5368,
+    "casa": 5368
+  },
+  "fator_oferta": 1,
+  "bairros": {},
+  "_exemplo_bairro": {
+    "vila do golf": {
+      "nome": "Vila do Golf",
+      "apelidos": [],
+      "apartamento": 0,
+      "casa": 0,
+      "fonte": "Descreva aqui a fonte do valor por bairro"
+    }
+  }
+}
